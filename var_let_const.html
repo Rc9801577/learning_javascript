@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src='main.js'></script>
+</head>
+<body>
+    <script>
+        var fname = "rohit"; // global scope
+         var fname = "raja";  //reassign
+         document.write(fname);
+
+         let lname = "orange";
+        //  let lname = "oran"; // reassign not allowed
+        iname = "gaikwad"; //re-decleare
+        document.write(iname);
+
+        const cname = "TCS"; //functional or block scope
+        // const" cname ="cognizent"; reassign not allowed
+        // cname = "FCT";
+        document.write(cname);
+
+    </script>
+    <script>
+        function example(){
+            var x = 1; //function scope
+            let y = 2; //block scope
+            const z = 3; //block scope
+            if(true){
+                var x = 10; // reassign
+                let y = 20; //block scope
+                const z = 30; //block scope
+                document.write("x:"+x +"<br>");
+                document.write("y:"+y +"<br>");
+                document.write("z:"+z +"<br><br>");//110 20 30 
+            }
+            document.write("x:"+x +"<br>");
+            document.write("y:"+y +"<br>");
+            document.write("z:"+z +"<br><br>"); //10 2 3
+        }
+        example();
+
+
+
+
+
+    </script>
+</body>
+</html>
