@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+   
+</head>
+<body>
+    <h1><span style="color: red; text-shadow: 4px 5px 6px blue;">OPERATORS</span></h1>
+    <hr>
+    <script>
+        //Airthmatic operators +,-,/,*,%,++,--
+
+        var a=10;
+        var b=13;
+        var c=a+b;
+        var d=a-b;
+        
+        c++;
+        c--;
+        c++;
+        c++;
+        c++;
+        c--;
+        document.write(c+"<br>")
+        document.write(d);
+        
+        </script>
+        <hr>
+
+        <script>
+            //Assiment Operator =,+=,-=,-+,%=,==
+            var x=10;
+            var y=5;
+            x+=y;
+            x-=y;// y=x+y
+            document.write(x+"<br>");
+            document.write(y);
+        
+        </script>
+        <hr>
+        <script>
+            var p=25;
+            var q ="25";
+            if(p==q){
+            document.write("its true");
+            }else{
+                document.write("its false")
+            }
+        </script>
+        <hr>
+        <h1><span style="color: red; text-shadow: 4px 5px 6px blue;">logical operators && || !</span></h1>
+        
+        <script>
+            
+            var age = 18;
+            if(age>=18 && age<=100){
+                document.write("eligible for vote <br>");
+            }      
+            var day = "sunday";
+            if(day==="saturday" || day=== "sunday"){
+                document.write("its weekend");
+            }else{
+                document.write("its weekdays");
+            }
+        </script>
+        <hr>
+         <h1><span style="color: red; text-shadow: 4px 5px 6px blue;">TERNARY OPERATORS</span></h1>
+        <script>
+            var  myage=18;
+            let eligibility = (myage>=18)?"eligible for vie":"not eligible";
+            document.write(eligibility);
+
+        </script>
+</body>
+</html>
