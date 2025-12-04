@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1><b>modify or update and delete concept</b></h1>
+    <script>
+         var a =["rohit",25,"male","software engineer"];
+         document.write(a +"<br>");
+
+         a[1]=28;
+          document.write(a+"<br>");
+          delete a[3];
+          document.write(a + "<br>");
+    </script>
+    <script>
+        // sorting and reverse
+        var a = ["tanuja","sudesh","kanchan","rohit","anish","vaibhav","eknath"];
+        document.write(a+"<br>");
+        a.sort();
+        document.write(a+"<br>");
+        a.reverse();
+        document.write(a+"<br>");
+    </script>
+    <script>
+    document.write("<h2>Push Pop Example</h2>");
+
+    var a = ["tanuja","sudesh","kanchan","rohit","anish","vaibhav","eknath"];
+
+    document.write("Original Array: " + a + "<br><br>");
+
+    // POP (last value remove)
+    a.pop(); // eknath removed
+    a.pop(); // vaibhav removed
+
+    document.write("After 2 POP operations: " + a + "<br><br>");
+
+    // PUSH (add new value)
+    a.push("prathmesh");
+
+    document.write("After PUSH(prathmesh): " + a + "<br>");
+</script>
+<script>
+    document.write("<h2>Concat and Join</h2>");
+
+    var a = ["tanuja", "sudesh", "kanchan", "rohit", "anish", "vaibhav", "eknath"];
+    var b = ["tanuja", "sudesh", "kanchan", "rohit", "anish", "vaibhav", "eknath"];
+    var c = ["lekhit", "akash"];
+
+    // 3 arrays ko combine karna (concatenate)
+    var result = a.concat(b, c);
+
+    document.write("Array A: " + a + "<br>");
+    document.write("Array B: " + b + "<br>");
+    document.write("Array C: " + c + "<br><br>");
+
+    document.write("<b>Concatenated Array:</b> " + result + "<br>");
+</script>
+
+<script>
+   document.write("<h2> slice example</h2>")
+     var a = ["tanuja", "sudesh", "kanchan", "rohit", "anish", "vaibhav", "eknath"];
+     document.write(a+"<br>")
+     // slice (start, end)
+     var b= a.slice(1,6);
+    document.write(b+"<br>")
+
+    document.write("<h2> splice example</h2>")
+    var a = ["tanuja", "sudesh", "kanchan", "rohit", "anish", "vaibhav", "eknath"];
+     document.write(a+"<br>")
+     // splice (index,how many delete,"new value")
+     a.splice(2,0,"arbaj","anand","ganesh");
+     document.write(a+"<br>")
+    
+</script>
+
+
+    
+</body>
+</html>

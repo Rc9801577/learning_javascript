@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var now = new Date();
+        document.write(now+"<br>");//output= Tue Dec 02 2025 13:18:15 GMT+0530 (India Standard Time)
+        document.write(now.toDateString()+"<br>");//output= Tue Dec 02 2025
+        document.write(now.getDate()+"<br>");//output= 2
+        
+        document.write(now.toLocaleDateString() + "<br>");//02/12/2025
+        document.write(now.getMonth()+1 + "<br>");// 12
+        document.write(now.getFullYear()+"<br>");//2025
+
+        document.write(now.toLocaleTimeString()+ "<br>");//1:26:37 PM
+    </script>
+</body>
+</html>

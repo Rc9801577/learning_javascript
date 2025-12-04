@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table of 5</title>
+</head>
+<body>
+
+<h1>Table of 5</h1>
+
+<script>
+    document.write("<ul>");
+
+    var i = 1;
+    while(i <= 10){
+        document.write("<li>5 × " + i + " = " + (5 * i) + "</li>");
+        i++;
+    }
+
+    document.write("</ul>");
+</script>
+<hr>
+<h1>Even Numbers (1 to 100)</h1>
+
+<script>
+    document.write("<ul>");
+
+    var i = 1;
+    while(i <= 100){
+        if(i % 2 == 0){
+            document.write("<li>" + i + "</li>");
+        }
+        i++;
+    }
+
+    document.write("</ul>");
+</script>
+<br>
+<h1>odd number</h1>
+
+<script>
+    document.write("<ul>");
+
+    var i = 1;
+    while(i <= 100){
+        if(i % 2 !== 0){
+            document.write("<li>" + i + "</li>");
+        }
+        i++;
+    }
+
+    document.write("</ul>");
+</script>
+
+</body>
+</html>
